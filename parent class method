@@ -1,0 +1,22 @@
+class Parent {
+    void show() {
+        System.out.println("This is the parent class method");
+    }
+}
+
+class Child extends Parent {
+    // Overriding the parent method
+    void show() {
+        System.out.println("This is the child class overridden method");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Parent p = new Parent();
+        p.show();
+
+        Parent c = new Child(); // runtime polymorphism
+        c.show();
+    }
+}
